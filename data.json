@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:28+08:00",
+  "generatedAt": "2026-12-21T12:31+08:00",
   "today": "2026-12-21",
   "fee": 20,
   "postage": 50,
@@ -46,12 +46,13 @@
       "spread": 13.3,
       "spreadPct": 25.58,
       "profit": 13230,
-      "industry": "—",
-      "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
-      "trend": "星等依目前價差以規則估算。",
+      "industry": "電腦伺服器與車用",
+      "outlook": "受惠AI伺服器與雲端資料中心建置需求，伺服器業務出貨動能強勁。",
+      "trend": "近20日大漲23.21%，受AI放量與法說展望正向激勵，多頭氣勢旺。",
       "stars": 4,
-      "reason": "依目前價差估算",
-      "aiGenerated": false
+      "reason": "價差達25%且動能強，獲利逾萬值得參與。",
+      "aiGenerated": true,
+      "aiSearch": false
     },
     {
       "code": "8390",
@@ -78,12 +79,13 @@
       "spread": 11.7,
       "spreadPct": 20.71,
       "profit": 11630,
-      "industry": "—",
-      "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
-      "trend": "星等依目前價差以規則估算。",
-      "stars": 3,
-      "reason": "依目前價差估算",
-      "aiGenerated": false
+      "industry": "綠能環保與廢棄物",
+      "outlook": "專注電子廢棄物與貴金屬回收，受惠循環經濟與金屬報價，營運穩健。",
+      "trend": "近20日小漲2.87%，走勢平穩，受貴金屬行情與永續題材帶動。",
+      "stars": 4,
+      "reason": "價差逾兩成緩衝充足，獲利穩健可抽。",
+      "aiGenerated": true,
+      "aiSearch": false
     },
     {
       "code": "2646",
@@ -110,12 +112,13 @@
       "spread": 2.0,
       "spreadPct": 12.9,
       "profit": 3930,
-      "industry": "—",
-      "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
-      "trend": "星等依目前價差以規則估算。",
-      "stars": 3,
-      "reason": "依目前價差估算",
-      "aiGenerated": false
+      "industry": "民航運輸業",
+      "outlook": "客運復甦與新航線拓展推升營收，惟面臨燃油成本波動及同業競爭。",
+      "trend": "近20日跌5.41%，市場關注現增稀釋效應與航空淡季表現。",
+      "stars": 2,
+      "reason": "價差僅約12%且偏弱，緩衝空間不足。",
+      "aiGenerated": true,
+      "aiSearch": false
     },
     {
       "code": "7883",
@@ -142,13 +145,15 @@
       "spread": 50.89,
       "spreadPct": 26.51,
       "profit": 50820,
-      "industry": "—",
-      "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
-      "trend": "星等依目前價差以規則估算。",
+      "industry": "連鎖觀光餐飲",
+      "outlook": "旗下擁知名吃到飽品牌，展店效益持續發酵，內需消費動能旺盛。",
+      "trend": "初上市無20日漲跌，興櫃價差逾26%，餐飲品牌具高關注度。",
       "stars": 4,
-      "reason": "依目前價差估算",
-      "aiGenerated": false
+      "reason": "獲利逾五萬吸引人，惟承銷價暫定本金高。",
+      "aiGenerated": true,
+      "aiSearch": false
     }
   ],
-  "aiModelUsed": false
+  "aiModelUsed": true,
+  "aiSearch": false
 }
