@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:36+08:00",
+  "generatedAt": "2026-12-22T10:01+08:00",
   "today": "2026-12-22",
   "fee": 20,
   "postage": 50,
@@ -40,12 +40,12 @@
       "lotShares": 10200000,
       "deductAmount": 52070,
       "refundAmount": 52050,
-      "marketPrice": 65.3,
+      "marketPrice": 69.7,
       "marketSource": "上市收盤",
       "change20d": 30.04,
-      "spread": 13.3,
-      "spreadPct": 25.58,
-      "profit": 13230,
+      "spread": 17.7,
+      "spreadPct": 34.04,
+      "profit": 17630,
       "industry": "—",
       "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
       "trend": "星等依目前價差以規則估算。",
@@ -104,12 +104,12 @@
       "lotShares": 25504000,
       "deductAmount": 31070,
       "refundAmount": 31050,
-      "marketPrice": 17.5,
+      "marketPrice": 17.7,
       "marketSource": "上市收盤",
       "change20d": -4.32,
-      "spread": 2.0,
-      "spreadPct": 12.9,
-      "profit": 3930,
+      "spread": 2.2,
+      "spreadPct": 14.19,
+      "profit": 4330,
       "industry": "—",
       "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
       "trend": "星等依目前價差以規則估算。",
@@ -150,6 +150,5 @@
       "aiGenerated": false
     }
   ],
-  "aiModelUsed": false,
-  "aiSearch": false
+  "aiModelUsed": false
 }
