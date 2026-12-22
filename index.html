@@ -41,7 +41,10 @@
     <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-3 mb-4">
       <h1 class="text-2xl font-bold tracking-tight text-slate-50">台股抽籤即時分析儀表板</h1>
       <div class="flex flex-wrap items-center gap-3">
-        <span id="updated" class="text-sm text-slate-400 num"></span>
+        <div class="text-sm num text-right leading-tight">
+          <div><span class="text-slate-400">最後更新</span> <span id="updated" class="text-slate-100 font-semibold"></span> <span id="ago" class="text-slate-400"></span></div>
+          <div class="text-xs text-slate-500">下次排程更新 <span id="nextRun"></span></div>
+        </div>
         <div class="flex gap-1" role="group" aria-label="狀態篩選">
           <button class="pill rounded-full px-3 py-1 text-sm" data-filter="all">全部</button>
           <button class="pill rounded-full px-3 py-1 text-sm" data-filter="申購中">申購中</button>
@@ -107,7 +110,7 @@
 </main>
 
 <script>
-const DATA = {"generatedAt": "2026-12-22T10:01+08:00", "today": "2026-12-22", "fee": 20, "postage": 50, "tradingDays": ["2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-04", "2027-01-05", "2027-01-06", "2027-01-07", "2027-01-08", "2027-01-11"], "offers": [{"code": "3706", "name": "神達", "market": "上市增資", "broker": "凱基", "status": "申購中", "subStart": "2026-12-18", "subEnd": "2026-12-22", "deductDate": "2026-12-23", "drawDate": "2026-12-24", "refundDate": "2026-12-28", "listDate": "2027-01-05", "sellSettleDate": "2027-01-07", "price": 52.0, "priceTentative": false, "shares": 1000, "lotShares": 10200000, "deductAmount": 52070, "refundAmount": 52050, "marketPrice": 69.7, "marketSource": "上市收盤", "change20d": 30.04, "spread": 17.7, "spreadPct": 34.04, "profit": 17630, "industry": "—", "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。", "trend": "星等依目前價差以規則估算。", "stars": 4, "reason": "依目前價差估算", "aiGenerated": false}, {"code": "8390", "name": "金益鼎", "market": "上櫃增資", "broker": "中國信託", "status": "申購中", "subStart": "2026-12-18", "subEnd": "2026-12-22", "deductDate": "2026-12-23", "drawDate": "2026-12-24", "refundDate": "2026-12-28", "listDate": "2027-01-05", "sellSettleDate": "2027-01-07", "price": 56.5, "priceTentative": false, "shares": 1000, "lotShares": 720000, "deductAmount": 56570, "refundAmount": 56550, "marketPrice": 68.0, "marketSource": "上櫃收盤", "change20d": 0.0, "spread": 11.5, "spreadPct": 20.35, "profit": 11430, "industry": "—", "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。", "trend": "星等依目前價差以規則估算。", "stars": 3, "reason": "依目前價差估算", "aiGenerated": false}, {"code": "2646", "name": "星宇航空", "market": "上市增資", "broker": "元大", "status": "申購中", "subStart": "2026-12-22", "subEnd": "2026-12-24", "deductDate": "2026-12-28", "drawDate": "2026-12-29", "refundDate": "2026-12-30", "listDate": "2027-01-07", "sellSettleDate": "2027-01-11", "price": 15.5, "priceTentative": false, "shares": 2000, "lotShares": 25504000, "deductAmount": 31070, "refundAmount": 31050, "marketPrice": 17.7, "marketSource": "上市收盤", "change20d": -4.32, "spread": 2.2, "spreadPct": 14.19, "profit": 4330, "industry": "—", "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。", "trend": "星等依目前價差以規則估算。", "stars": 3, "reason": "依目前價差估算", "aiGenerated": false}, {"code": "7883", "name": "饗賓", "market": "初上市", "broker": "元大", "status": "申購中", "subStart": "2026-12-22", "subEnd": "2026-12-24", "deductDate": "2026-12-28", "drawDate": "2026-12-29", "refundDate": "2026-12-30", "listDate": "2027-01-05", "sellSettleDate": "2027-01-07", "price": 192.0, "priceTentative": true, "shares": 1000, "lotShares": 1332000, "deductAmount": 192070, "refundAmount": 192050, "marketPrice": 242.62, "marketSource": "興櫃均價", "change20d": null, "spread": 50.62, "spreadPct": 26.36, "profit": 50550, "industry": "—", "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。", "trend": "星等依目前價差以規則估算。", "stars": 4, "reason": "依目前價差估算", "aiGenerated": false}], "aiModelUsed": false};
+const DATA = {"generatedAt": "2026-12-22T10:41+08:00", "today": "2026-12-22", "fee": 20, "postage": 50, "tradingDays": ["2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28", "2026-12-29", "2026-12-30", "2026-12-31", "2027-01-04", "2027-01-05", "2027-01-06", "2027-01-07", "2027-01-08", "2027-01-11"], "offers": [{"code": "3706", "name": "神達", "market": "上市增資", "broker": "凱基", "status": "申購中", "subStart": "2026-12-18", "subEnd": "2026-12-22", "deductDate": "2026-12-23", "drawDate": "2026-12-24", "refundDate": "2026-12-28", "listDate": "2027-01-05", "sellSettleDate": "2027-01-07", "price": 52.0, "priceTentative": false, "shares": 1000, "lotShares": 10200000, "deductAmount": 52070, "refundAmount": 52050, "marketPrice": 69.7, "marketSource": "上市收盤", "change20d": 30.04, "spread": 17.7, "spreadPct": 34.04, "profit": 17630, "industry": "伺服器與車電", "outlook": "AI伺服器與雲端資料中心需求支撐景氣，神達為主要代工與車用電子布局者。", "trend": "近20日漲30.04%，短線漲幅高且近期新聞資訊有限，留意增資壓力。", "stars": 4, "reason": "價差逾34%具緩衝，留意高檔與增資賣壓", "aiGenerated": true, "aiSearch": false, "analyzedAt": "2026-12-22T10:41+08:00"}, {"code": "8390", "name": "金益鼎", "market": "上櫃增資", "broker": "中國信託", "status": "申購中", "subStart": "2026-12-18", "subEnd": "2026-12-22", "deductDate": "2026-12-23", "drawDate": "2026-12-24", "refundDate": "2026-12-28", "listDate": "2027-01-05", "sellSettleDate": "2027-01-07", "price": 56.5, "priceTentative": false, "shares": 1000, "lotShares": 720000, "deductAmount": 56570, "refundAmount": 56550, "marketPrice": 68.0, "marketSource": "上櫃收盤", "change20d": 0.0, "spread": 11.5, "spreadPct": 20.35, "profit": 11430, "industry": "環保貴金屬回收", "outlook": "受惠循環經濟與貴金屬價格波動，為台灣電子廢棄物與貴金屬回收重要廠。", "trend": "近20日股價持平，走勢相對穩健；近期法說、營收與新聞資訊有限。", "stars": 4, "reason": "價差約20%且近月走穩，資金門檻適中", "aiGenerated": true, "aiSearch": false, "analyzedAt": "2026-12-22T10:41+08:00"}, {"code": "2646", "name": "星宇航空", "market": "上市增資", "broker": "元大", "status": "申購中", "subStart": "2026-12-22", "subEnd": "2026-12-24", "deductDate": "2026-12-28", "drawDate": "2026-12-29", "refundDate": "2026-12-30", "listDate": "2027-01-07", "sellSettleDate": "2027-01-11", "price": 15.5, "priceTentative": false, "shares": 2000, "lotShares": 25504000, "deductAmount": 31070, "refundAmount": 31050, "marketPrice": 17.7, "marketSource": "上市收盤", "change20d": -4.32, "spread": 2.2, "spreadPct": 14.19, "profit": 4330, "industry": "航空運輸", "outlook": "跨境旅運維持需求但受油價與匯率影響，星宇屬積極擴張航網與機隊的新興航空。", "trend": "近20日跌4.32%，線型偏弱；近期新聞與營收資訊有限，增資張數多。", "stars": 2, "reason": "價差14%偏薄，近跌且增資賣壓較大", "aiGenerated": true, "aiSearch": false, "analyzedAt": "2026-12-22T10:41+08:00"}, {"code": "7883", "name": "饗賓", "market": "初上市", "broker": "元大", "status": "申購中", "subStart": "2026-12-22", "subEnd": "2026-12-24", "deductDate": "2026-12-28", "drawDate": "2026-12-29", "refundDate": "2026-12-30", "listDate": "2027-01-05", "sellSettleDate": "2027-01-07", "price": 192.0, "priceTentative": true, "shares": 1000, "lotShares": 1332000, "deductAmount": 192070, "refundAmount": 192050, "marketPrice": 242.62, "marketSource": "興櫃均價", "change20d": null, "spread": 50.62, "spreadPct": 26.36, "profit": 50550, "industry": "連鎖餐飲", "outlook": "台灣內需餐飲景氣具韌性，饗賓深耕中高價自助餐品牌，具備規模與品牌優勢。", "trend": "興櫃均價242.62元，承銷熱度資訊有限；初上市前五日無漲跌幅限制。", "stars": 3, "reason": "價差26%但價未定且備款高，波動大", "aiGenerated": true, "aiSearch": false, "analyzedAt": "2026-12-22T10:41+08:00"}], "aiModelUsed": true, "aiSearch": false};
 
 const $ = (s) => document.querySelector(s);
 const fmtMoney = (n) => (n < 0 ? "-" : "") + "NT$" + Math.abs(Math.round(n)).toLocaleString("en-US");
@@ -284,7 +287,7 @@ function renderCards() {
       <div class="space-y-1">
         <div class="flex items-center gap-2 flex-wrap text-xs">
           <span class="px-2 py-0.5 rounded-full" style="background:#334155;color:#e2e8f0">${esc(o.industry)}</span>${chg}
-          ${o.aiGenerated ? "" : `<span class="text-slate-500">規則評等</span>`}
+          ${!o.aiGenerated ? `<span class="text-slate-500">規則評等</span>` : o.aiReused ? `<span class="text-slate-500 num">沿用 ${fmtTpe(new Date(o.analyzedAt).getTime())} 的分析</span>` : ""}
         </div>
         <p class="text-sm text-slate-300 leading-snug">${esc(o.outlook)}</p>
         <p class="text-sm text-slate-400 leading-snug">${esc(o.trend)}</p>
@@ -302,6 +305,42 @@ function renderCards() {
   }).join("");
 }
 
+// 排程（台灣時間，週一～週五）；需與 .github/workflows/daily.yml 的 cron 一致
+const SCHEDULE = [[9, 30], [17, 0]];
+const TPE = 8 * 3600e3;
+// 以「台灣時間的年月日時分」建立 UTC 時間戳
+const tpeTs = (y, m, d, hh, mm) => Date.UTC(y, m, d, hh, mm) - TPE;
+const fmtTpe = (ts) => {
+  const t = new Date(ts + TPE);
+  return `${String(t.getUTCMonth() + 1).padStart(2, "0")}/${String(t.getUTCDate()).padStart(2, "0")}(${wk[t.getUTCDay()]}) ${String(t.getUTCHours()).padStart(2, "0")}:${String(t.getUTCMinutes()).padStart(2, "0")}`;
+};
+function slots(now, dir) {
+  // dir=1 找下一個排程時間，dir=-1 找上一個
+  const base = new Date(now + TPE);
+  const out = [];
+  for (let i = -7; i <= 7; i++) {
+    const d = new Date(Date.UTC(base.getUTCFullYear(), base.getUTCMonth(), base.getUTCDate() + i));
+    const w = d.getUTCDay();
+    if (w === 0 || w === 6) continue;
+    for (const [hh, mm] of SCHEDULE) out.push(tpeTs(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), hh, mm));
+  }
+  return dir > 0 ? out.filter((x) => x > now).sort((a, b) => a - b)[0] : out.filter((x) => x <= now).sort((a, b) => b - a)[0];
+}
+function renderClock() {
+  const gen = new Date(DATA.generatedAt).getTime();
+  const now = Date.now();
+  const mins = Math.max(0, Math.round((now - gen) / 60000));
+  const ago = mins < 1 ? "剛剛" : mins < 60 ? `${mins} 分鐘前` : mins < 1440 ? `${Math.floor(mins / 60)} 小時 ${mins % 60} 分前` : `${Math.floor(mins / 1440)} 天前`;
+  $("#updated").textContent = fmtTpe(gen);
+  // 上一個排程時間已過 90 分鐘仍未更新，視為延遲
+  const prev = slots(now, -1);
+  const late = prev && gen < prev - 30 * 60e3 && now - prev > 90 * 60e3;
+  const agoEl = $("#ago");
+  agoEl.textContent = `・${ago}` + (late ? "（排程可能延遲）" : "");
+  agoEl.style.color = late ? "var(--amber)" : "";
+  $("#nextRun").textContent = fmtTpe(slots(now, 1));
+}
+
 function renderAll() {
   document.querySelectorAll("[data-filter]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === filter)));
   renderKPI(); renderChart(); renderGantt(); renderCards();
@@ -310,8 +349,9 @@ function renderAll() {
 function init() {
   if (!DATA) { document.body.innerHTML = '<p class="p-8 text-slate-300">尚無資料。</p>'; return; }
   const t = new Date(DATA.generatedAt);
-  $("#updated").textContent = `資料更新：${t.getFullYear()}/${String(t.getMonth() + 1).padStart(2, "0")}/${String(t.getDate()).padStart(2, "0")} ${String(t.getHours()).padStart(2, "0")}:${String(t.getMinutes()).padStart(2, "0")}`;
-  $("#foot").textContent = `資料來源：臺灣證券交易所、證券櫃檯買賣中心公開資訊${DATA.aiModelUsed ? "・產業摘要與評等由 Gemini 產生" : "・本次未使用 AI 分析，星等為規則估算"}`;
+  renderClock();
+  setInterval(renderClock, 60000);
+  $("#foot").textContent = `資料來源：臺灣證券交易所、證券櫃檯買賣中心公開資訊${DATA.aiModelUsed ? (DATA.aiSearch ? "・產業摘要與評等由 Gemini 產生（含即時搜尋）" : "・產業摘要與評等由 Gemini 產生（未使用即時搜尋，資訊可能不是最新）") : "・本次未使用 AI 分析，星等為規則估算"}`;
   document.querySelectorAll("[data-filter]").forEach((b) => b.addEventListener("click", () => { filter = b.dataset.filter; renderAll(); }));
   $("#cards").addEventListener("change", (e) => {
     const code = e.target.dataset?.code; if (!code) return;

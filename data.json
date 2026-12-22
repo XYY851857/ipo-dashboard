@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:01+08:00",
+  "generatedAt": "2026-12-22T10:41+08:00",
   "today": "2026-12-22",
   "fee": 20,
   "postage": 50,
@@ -46,12 +46,14 @@
       "spread": 17.7,
       "spreadPct": 34.04,
       "profit": 17630,
-      "industry": "—",
-      "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
-      "trend": "星等依目前價差以規則估算。",
+      "industry": "伺服器與車電",
+      "outlook": "AI伺服器與雲端資料中心需求支撐景氣，神達為主要代工與車用電子布局者。",
+      "trend": "近20日漲30.04%，短線漲幅高且近期新聞資訊有限，留意增資壓力。",
       "stars": 4,
-      "reason": "依目前價差估算",
-      "aiGenerated": false
+      "reason": "價差逾34%具緩衝，留意高檔與增資賣壓",
+      "aiGenerated": true,
+      "aiSearch": false,
+      "analyzedAt": "2026-12-22T10:41+08:00"
     },
     {
       "code": "8390",
@@ -78,12 +80,14 @@
       "spread": 11.5,
       "spreadPct": 20.35,
       "profit": 11430,
-      "industry": "—",
-      "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
-      "trend": "星等依目前價差以規則估算。",
-      "stars": 3,
-      "reason": "依目前價差估算",
-      "aiGenerated": false
+      "industry": "環保貴金屬回收",
+      "outlook": "受惠循環經濟與貴金屬價格波動，為台灣電子廢棄物與貴金屬回收重要廠。",
+      "trend": "近20日股價持平，走勢相對穩健；近期法說、營收與新聞資訊有限。",
+      "stars": 4,
+      "reason": "價差約20%且近月走穩，資金門檻適中",
+      "aiGenerated": true,
+      "aiSearch": false,
+      "analyzedAt": "2026-12-22T10:41+08:00"
     },
     {
       "code": "2646",
@@ -110,12 +114,14 @@
       "spread": 2.2,
       "spreadPct": 14.19,
       "profit": 4330,
-      "industry": "—",
-      "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
-      "trend": "星等依目前價差以規則估算。",
-      "stars": 3,
-      "reason": "依目前價差估算",
-      "aiGenerated": false
+      "industry": "航空運輸",
+      "outlook": "跨境旅運維持需求但受油價與匯率影響，星宇屬積極擴張航網與機隊的新興航空。",
+      "trend": "近20日跌4.32%，線型偏弱；近期新聞與營收資訊有限，增資張數多。",
+      "stars": 2,
+      "reason": "價差14%偏薄，近跌且增資賣壓較大",
+      "aiGenerated": true,
+      "aiSearch": false,
+      "analyzedAt": "2026-12-22T10:41+08:00"
     },
     {
       "code": "7883",
@@ -142,13 +148,16 @@
       "spread": 50.62,
       "spreadPct": 26.36,
       "profit": 50550,
-      "industry": "—",
-      "outlook": "尚未取得 AI 產業分析（未設定 Key 或 Gemini 呼叫失敗）。",
-      "trend": "星等依目前價差以規則估算。",
-      "stars": 4,
-      "reason": "依目前價差估算",
-      "aiGenerated": false
+      "industry": "連鎖餐飲",
+      "outlook": "台灣內需餐飲景氣具韌性，饗賓深耕中高價自助餐品牌，具備規模與品牌優勢。",
+      "trend": "興櫃均價242.62元，承銷熱度資訊有限；初上市前五日無漲跌幅限制。",
+      "stars": 3,
+      "reason": "價差26%但價未定且備款高，波動大",
+      "aiGenerated": true,
+      "aiSearch": false,
+      "analyzedAt": "2026-12-22T10:41+08:00"
     }
   ],
-  "aiModelUsed": false
+  "aiModelUsed": true,
+  "aiSearch": false
 }
